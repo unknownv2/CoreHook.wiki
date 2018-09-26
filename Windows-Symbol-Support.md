@@ -4,7 +4,7 @@
 You can use a debugger such as Visual Studio or WindDbg to automatically download symbol files (PDBs) to your specified cache folder.
 
 ## Downloading Symbols Manually
-You can also download the **PDB** files for a **DLL** or **EXE** manually using the SymChk tool.
+You can also download the **PDB** files for a **DLL** or **EXE** manually using the **SymChk** tool.
 
 An example on how to download the symbols for the `kernel32.dll`:
 
