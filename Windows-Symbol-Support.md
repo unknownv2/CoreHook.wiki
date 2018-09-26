@@ -15,7 +15,7 @@ symchk C:\Windows\System32\kernel32.dll /s C:\SymbolCache /v
 To download symbols for the entire directory, you can run:
 
 ```
-symchk /r C:\Windows\System32 /s srv*C:\SymbolCache*https://msdl.microsoft.com/downloads/symbols
+symchk /r C:\Windows\System32 /s srv*C:\SymbolCache\*https://msdl.microsoft.com/downloads/symbols
 ```
 The `/v (verbose output mode)` switch gives you more information about the downloaded file.
 
