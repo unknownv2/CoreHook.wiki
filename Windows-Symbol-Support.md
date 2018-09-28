@@ -23,4 +23,5 @@ The `/v (verbose output mode)` switch gives you more information about the downl
 ## Suggested Readings and References
 
 * https://docs.microsoft.com/en-us/windows-hardware/drivers/debugger/using-symchk
+* https://docs.microsoft.com/en-us/windows-hardware/drivers/debugger/symchk-command-line-options
 * https://docs.microsoft.com/en-us/windows/desktop/dxtecharts/debugging-with-symbols
